@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Ejercicios</title>
+    <script src = "../js/10_ejercicios.js"></script>
+    <link rel="stylesheet" href="../mi_estilo/style.css">
+</head>
+<body>
+    <header>
+        <h1>Daniel Oviedo</h1>
+    </header>
+
+    <div id="cont">
+        <!-- Parte 1 -->
+        <div class="espacio">
+            <p>
+                Has hecho una compra y sabes el precio del producto y 
+                su iva. Haz un script que te calcule el precio total
+                que vas a pagar por tu compra.
+            </p>
+            <br>
+            <input type="number" id="producto" placeholder="Precio Producto">
+            <input type="number" id="iva" placeholder="iva">
+            <br>
+            <button onclick="compra()">Calcular con Iva</button>
+            <br>
+            <input type="text" id="resultado2" placeholder="Resultado" readonly>
+            <div>
+                <p id="resultxt2">Resultado: </p>
+            </div>
+        </div>
+
+        <!-- Parte 2 -->
+        <div class="espacio">
+            <p>
+                En una variable tienes el lado de un cuadrado, debes
+                escribir un programa que te calcule el área y el perímetro del cuadrado.
+            </p>
+            <br>
+            <input type="number" id="cuadrado" placeholder="Digite lado del cuadrado">
+            <br>
+            <button onclick="areaPerimetro()">Hallar</button>
+            <p>Area: </p>
+            
+            <input type="text" id="resultado3.1" placeholder="Resultado" readonly>
+            <p>Perimetro: </p>
+            <input type="text" id="resultado3.2" placeholder="Resultado" readonly>
+            <div>
+                <p id="resultxt3.1">Resultado area: </p>
+            </div>
+            <br>
+            <div>
+                <p id="resultxt3.2">Resultado Perimetro: </p>
+            </div>
+        </div>
+
+
+
+        <!-- Parte 3 -->
+        <div class="espacio">
+            <p>
+                En este script debes pedir al usuario un número de dos dígitos y debes devolver el 
+                número de unidades y de decenas, o sea, cada dígito del número. Usa solo 
+                operaciones aritméticas.
+            </p>
+            <br>
+            <input type="number" id="decena" placeholder="Digite numero">
+            <br>
+            <button onclick="unidadesDecenas()">Unidad y Decena</button>
+            <br>
+            <p>Unidad: </p>
+            <input type="text" id="resultado4.1" placeholder="Resultado" readonly>
+            <p>Decena: </p>
+            <input type="text" id="resultado4.2" placeholder="Resultado" readonly>
+            <div>
+                <p id="resultxt4.1">Resultado Unidad: </p>
+            </div>
+            <br>
+            <div>
+                <p id="resultxt4.2">Resultado Decena: </p>
+            </div>
+        </div>
+
+
+
+
+        <!-- Parte 4 -->
+        <div class="espacio">
+            <p>
+                Una tortilla de patatas lleva 200 gramos de patatas por persona.
+                Por cada kilo de patatas se necesitan 5 huevos y 300 gramos de
+                cebolla. Escribe un script que dado el número de comensales calcule
+                las cantidades de ingredientes necesarias.
+            </p>
+            <br>
+            <input type="number" id="personas" placeholder="Digite el numero de comensales">
+            <button onclick="ingrediente()">Total de ingredientes</button>
+            <br>
+            <p id="resultado5"></p>
+            <p id="resultado5.1"></p>
+            <p id="resultado5.2"></p>
+        </div>
+        
+        <!-- Parte 5 -->
+        <div class="espacio">
+            <p>
+                Juego de adivinar el numero entre 0 y 100, al final debe mostrar el numero 
+                de intentos y los números ingresados, el usuario tiene un máximo de 15 
+                intentos los cuales se deben mostrar en cuenta regresiva; adicional dar 
+                pistas si el numero ingresado es mayor o menor al que se debe adivinar.
+            </p>
+            <br>
+            <input type="number" id="adivinar" placeholder="Digite numero a adivinar">
+            <br>
+            <button id="btnAdivinar" onclick="adivinar()">Enter</button>
+            <button onclick="reiniciar()">Reiniciar</button>
+            <br>
+            <input type="text" id="resultado6" placeholder="Resultado" readonly>
+            <div>
+                <p id="resultxt6"></p>
+            </div>
+        </div>
+
+        <!-- Parte 6 -->
+        <div class="espacio">
+            <p>
+                Serie Fibonacci donde el usuario decide el numero de secuencias a mostrar.
+            </p>
+            <br>
+            <input type="number" id="fibonacci" placeholder="Digite numero">
+            <br>
+            <button onclick="fibonacci()">Serie fibonacci</button>
+            <br>
+            <input type="text" id="resultado7" placeholder="Resultado" readonly>
+            <div>
+                <p id="resultxt7">Resultado: </p>
+            </div>
+        </div>
+
+        <!-- Parte 7 -->
+        <div class="espacio">
+            <p>
+                Realizar programa; Introducción de 2 números y el ordenador indica cual es
+                el menor y cual ayor o si son iguales.
+            </p>
+            <br>
+            <input type="number" id="mayMen" placeholder="Digite numero">
+            <input type="number" id="menMay" placeholder="Digite numero">
+            <br>
+            <button onclick="mayorMenor()">Verificar</button>
+            <br>
+            <input type="text" id="resultado8" placeholder="Resultado" readonly>
+            <div>
+                <p id="resultxt8">Resultado: </p>
+            </div>
+        </div>
+
+        <!-- Parte 8 -->
+        <div class="espacio">
+            <p>
+                Realizar programa que calcule el factorial de un número entero no 
+                negativo ingresado por el usuario.
+            </p>
+            <br>
+            <input type="number" id="numFactorial" placeholder="Numero factorial">
+            <br>
+            <button onclick="factorial()">Mostrar</button>
+            <br>
+            <input type="text" id="resultado9" placeholder="Resultado" readonly>
+            <div>
+                <p id="resultxt9">Resultado: </p>
+            </div>
+        </div>
+
+        <!-- Parte 9 -->
+        <div class="espacio">
+            <p>
+                Escribe un programa que solicite al usuario dos números y luego 
+                muestre todos los números múltiplos de 6 que hay entre esos dos 
+                números, incluyendo los extremos.
+            </p>
+            <br>
+            <input type="number" id="multiplo1" placeholder="Digite menor">
+            <input type="number" id="multiplo2" placeholder="Digite mayor">
+            <br>
+            <button onclick="multiplo()">Multiplo</button>
+            <br>
+            <input type="text" id="resultado10" placeholder="Resultado" readonly>
+            <div>
+                <p id="resultxt10">Resultado: </p>
+            </div>
+        </div>
+
+        <!-- Parte 10 -->
+        <div class="espacio">
+            <p>
+                Crear un programa que genere un arreglo con 20 números entre 0 y 100, muestre este 
+                arreglo y luego cree 2 arreglos adiciones donde se separan pares de impares.
+            </p>
+            <br>
+            <button onclick="tresArreglos()">Generar Arreglo</button>
+            <div>
+                <p id="resultxt11">Arreglo aleatorio generado: </p>
+                <br>
+                <p id="resultxtPar">Arreglo pares: </p>
+                <br>
+                <p id="resultxtImpar">Arreglo impares: </p>
+            </div>
+        </div>
+        <!-- Parte 11 -->
+        <div class="espacio">
+            <p>
+                Crear un programa que genere un arreglo con 10 números entre 10 y 20, lo muestre
+                y luego elimine los múltiplos 3 mostrando como quedaría el arreglo modificado.
+            </p>
+            <br>
+            <button onclick="borrarMultiplo()">Generar arreglo del 10 al 20</button>
+            <div>
+                <p id="resultxt12">Arreglo aleatorio generado: </p>
+                <br>
+                <p id="resultxtBorrar">Arreglo modificado multiplo de 3: </p>
+            </div>
+        </div>
+
+        <!-- Parte 12 -->
+        <div class="espacio">
+            <p>
+                Dados los 3 lados de un triangulo estimar su área, y determinar
+                si es equilátero, isósceles o escaleno.
+            </p>
+            <br>
+            <input type="number" id="lado1" placeholder="Ingrese lado 1">
+            <input type="number" id="lado2" placeholder="Ingrese lado 2">
+            <input type="number" id="lado3" placeholder="Ingrese lado 3">
+            <br>
+            <button onclick="triangulo()">Calcular</button>
+            <br>
+            <input type="text" id="resultado13" readonly>
+            <div>
+                <p id="resultxt13"></p>
+            </div>
+        </div>
+
+        <!-- Parte 13 -->
+         <div class="espacio">
+            <p>
+                Crear un arreglo con n palabras, generar un nuevo arreglo con la 
+                cantidad de caracteres de cada palabra y por ultimo determinar de 
+                cuantos caracteres seria la oración con estas palabras.
+            </p>
+            <br>
+            <input type="text" id="palabra" placeholder="Escriba una oracion">
+            <button onclick="oracion()">Mostrar caracteres</button>
+            <input type="text" id="resultado14" readonly>
+            <div>
+                <p id="resultxt14"></p>
+            </div>
+        </div>
+        
+        <!-- Parte 14 -->
+        
+        <div class="espacio">
+            <p>
+                Generar un arreglo con 10 números, generar 2 nuevos arreglos, con uno 
+                invertir su contenido de manera algorítmica y el otro con el uso de la
+                función (reverse)
+            </p>
+            <br>
+            <button onclick="invertir()">Generar</button>
+            
+            <div>
+                <p id="arregloOriginal"></p>
+            </div>
+            
+            <div>
+                <p id="arregloReverse"></p>
+            </div>
+            <br>
+            <div>
+                <p id="arregloAlgoritmo"></p>
+            </div>
+        </div>
+
+        <!-- Parte 15 -->
+        <div class="espacio">
+            <p>
+                Realizar calculadora básica, donde el usuario decide 
+                la operación a realizar mediante input type radio
+            </p>
+            <br>
+            <input type="number" id="numCalculadora1" placeholder="Numero 1">
+            <input type="number" id="numCalculadora2" placeholder="Numero 2">
+            <br><br>
+
+            <input type="radio" name="operacion" value="suma"> Sumar
+            <input type="radio" name="operacion" value="resta"> Restar
+            <input type="radio" name="operacion" value="multi"> Multiplicar
+            <input type="radio" name="operacion" value="div"> Dividir
+
+            <br><br>
+            <button onclick="calculadora()">Calcular</button>
+
+            <br><br>
+            <input type="text" id="resultado15" readonly>
+            <p id="resultxt15">Resultado: </p>
+        </div>
+    </div>    
+</body>
+</html>
