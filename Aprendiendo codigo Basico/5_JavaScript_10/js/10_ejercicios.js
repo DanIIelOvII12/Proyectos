@@ -140,7 +140,6 @@ function adivinar(){
 function fibonacci(){ //Ejercicio 6
     x = 0
     y = 1
-    z = 1
     n = parseInt(document.getElementById("fibonacci").value)
 
     serie = "0 1 "
@@ -209,6 +208,8 @@ function factorial(){ //Ejercicio 8
     resultado2.innerHTML = "Resultado: " + proceso + " = " + facto
 }
 
+
+
 /* Escribe un programa que solicite al usuario dos números
 y luego muestre todos los números múltiplos de 6 que hay 
 entre esos dos números, incluyendo los extremos. */
@@ -241,7 +242,7 @@ function multiplo(){ //Ejercicio 9
 }
 
 /* Crear un programa que genere un arreglo con 20 números entre
-0 y 100, muestre este arreglo y luego cree 2 arreglos adiciones 
+0 y 100, muestre este arreglo y luego cree 2 arreglos adiciones
 donde se separan pares de impares.*/
 function tresArreglos(){ //Ejercicio 10
     num = []
@@ -328,9 +329,9 @@ function triangulo(){ //Ejercicio 12
     resultado2.innerHTML = "Área: " + area.toFixed(2)
 }
 
-/*Crear un arreglo con n palabras, generar un nuevo 
+/*Crear un arreglo con n palabras, generar un nuevo
 arreglo con la cantidad de caracteres de cada palabra
-y por ultimo determinar de cuantos caracteres seria 
+y por ultimo determinar de cuantos caracteres seria
 la oración con estas palabras. */
 function oracion(){// Ejercicio 13
 
@@ -419,4 +420,3 @@ function calculadora(){ //Ejercicio 15
     resultado1.value = res
     resultado2.innerHTML = "Resultado: " + res
 }
-
